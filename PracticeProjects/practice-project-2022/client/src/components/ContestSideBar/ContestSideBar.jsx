@@ -78,6 +78,7 @@ const ContestSideBar = props => {
                 <span>{User.displayName}</span>
               </div>
             </div>
+            <span className={styles.customerEmail}>{User.email}</span>
           </div>
         )}
       </div>
