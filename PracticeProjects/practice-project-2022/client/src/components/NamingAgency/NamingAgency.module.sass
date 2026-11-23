@@ -1,0 +1,59 @@
+.agencySection
+  width: 100%
+  padding: 60px 20px
+  background-color: white
+  box-sizing: border-box
+
+.wrapper
+  max-width: 1200px
+  margin: 0 auto
+  display: flex
+  flex-direction: column
+  align-items: center
+  text-align: center
+
+.title
+  margin: 0 0 20px
+  font-size: 36px
+  font-weight: 700
+  line-height: 1.25
+  color: midnightblue
+
+  @media (max-width: 560px)
+    font-size: 28px
+
+.subtitle
+  max-width: 600px
+  margin: 0 0 56px
+  font-size: 15px
+  line-height: 1.65
+  color: gray
+
+.cardsGrid
+  width: 100%
+  margin-bottom: 50px
+  display: grid
+  grid-template-columns: repeat(4, 1fr)
+  gap: 32px
+
+  @media (max-width: 960px)
+    grid-template-columns: repeat(2, 1fr)
+
+  @media (max-width: 560px)
+    grid-template-columns: 1fr
+
+.learnMoreBtn
+  display: inline-block
+  text-decoration: none
+  padding: 16px 32px
+  border: none
+  border-radius: 6px
+  background-color: tomato
+  color: white
+  font-size: 15px
+  font-weight: 600
+  cursor: pointer
+  transition: background-color 0.2s ease
+
+  &:hover
+    background-color: orangered

@@ -1,13 +1,17 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { connect } from 'react-redux';
-import Header from '../../components/Header/Header';
+
+import carouselConstants from '../../carouselConstants';
 import CONSTANTS from '../../constants';
+
+import Header from '../../components/Header/Header';
 import SlideBar from '../../components/SlideBar/SlideBar';
 import Footer from '../../components/Footer/Footer';
-import styles from './Home.module.sass';
-import carouselConstants from '../../carouselConstants';
 import Spinner from '../../components/Spinner/Spinner';
+import NamingAgency from "../../components/NamingAgency/NamingAgency";
+
+import styles from './Home.module.sass';
 
 const Home = props => {
   const [index, setIndex] = useState(0);
@@ -38,6 +42,7 @@ const Home = props => {
       ) : (
         <>
           <div className={styles.container}>
+            <NamingAgency />
             <div className={styles.headerBar}>
               <div className={styles.headline}>
                 <span>Find the Perfect Name for</span>
