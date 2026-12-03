@@ -1,0 +1,23 @@
+# Зависимости
+node_modules/
+
+# Переменные окружения (секреты, ключи API, доступы к БД)
+.env
+.env.local
+.env.*.local
+
+# Логи
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
+
+# Папки сборки и кеш (на будущее)
+dist/
+build/
+.cache/
