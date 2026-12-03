@@ -1,12 +1,7 @@
 const http = require('http');
-const express = require('express');
+const app = require('./app');
 
 const SERVER_PORT = process.env.SERVER_PORT || 5000;
-const app = express();
-
-app.get('/', (req, res) => {
-    res.status(200).send('app result');
-})
 
 const httpServer = http.createServer(app);
 
